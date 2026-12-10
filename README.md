@@ -73,7 +73,7 @@ An auto-generated client for Java programmatic access to [TheTVDB v4 API](https:
 <dependency>
   <groupId>com.amilesend</groupId>
   <artifactId>tvdb-java-client</artifactId>
-  <version>4.1.12</version>
+  <version>4.9.0-1.0</version>
 </dependency>
 ```
 
@@ -94,7 +94,8 @@ final List<SearchResult> resultList = searchApi.getSearchResults(
         null,       // company 
         null,       // country
         null,       // director
-        null,       // language
+        null,       // language (no longer used)
+        "eng",      // primary language
         null,       // primaryType
         null,       // network
         null,       // remoteId
